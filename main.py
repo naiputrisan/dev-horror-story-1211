@@ -4,6 +4,8 @@ The story stacks three real dev nightmares in one breath: a Friday-evening
 mistake, production confused with staging, and the backup folder that turns
 out to hold three years of zero-byte files. The scare lands on the last
 clause, when the safety net is revealed to have never existed.
+Revised after a local run: kept the 6:58 timestamp (two minutes to
+the weekend) because the specificity is what makes it sting.
 """
 
 import os
